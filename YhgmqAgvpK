@@ -1,0 +1,14 @@
+```python
+import random
+
+options = ["rock", "paper", "scissors"]
+computer_choice = random.choice(options)
+player_choice = random.choice(options)
+
+if computer_choice == player_choice:
+    print("It's a tie!")
+elif (computer_choice == "rock" and player_choice == "scissors") or (computer_choice == "paper" and player_choice == "rock") or (computer_choice == "scissors" and player_choice == "paper"):
+    print("Computer wins!")
+else:
+    print("Player wins!")
+```
